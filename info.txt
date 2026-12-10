@@ -1,0 +1,8 @@
+FINAL PROJECT – Responsive Website with Tailwind CSS
+Name : Dinda Charmia Hia
+NIM  : 2581005
+
+GitHub repository URL      : https://github.com/dindachr-2581005/dindaworks.site
+Live Vercel URL            : https://dindaworkssite.vercel.app
+Approved original homepage : https://www.biofarma.co.id
+Custom domain              : https://dindaworks.site
